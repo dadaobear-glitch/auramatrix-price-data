@@ -5,6 +5,7 @@ announced,google/gemini-3.8-flash,gemini-api,STANDARD,USD,0.75,1.5,3.75,7.5,2026
 announced,google/gemini-3.8-flash,gemini-api,BATCH,USD,0.375,0.75,1.875,3.75,2026-11-23T22:15:02Z,2027-01-01
 announced,google/gemini-4-argon,gemini-api,STANDARD,USD,2,4,10,20,2026-11-10T22:15:02Z,2026-12-01
 announced,google/gemini-4-argon,gemini-api,BATCH,USD,1,2,5,10,2026-11-10T22:15:02Z,2026-12-01
+observed,moonshot/kimi-k3.1-pro,openrouter,STANDARD,USD,0.2403,0.253,8.1523,8.8,2026-11-29T22:15:05Z,
 observed,deepseek/deepseek-v4-pro,openrouter,STANDARD,USD,0.58319,0.89,1.5228,1.5069,2026-11-28T22:15:05Z,
 observed,moonshot/kimi-k3.1-pro,openrouter,STANDARD,USD,0.2403,0.2403,8.4023,8.1523,2026-11-28T22:15:05Z,
 observed,deepseek/deepseek-v4-pro,openrouter,STANDARD,USD,0.64572,0.58319,1.5663,1.5228,2026-11-27T22:15:06Z,
