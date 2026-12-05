@@ -43,6 +43,3 @@ observed,zhipu/glm-5.3-flash,openrouter,STANDARD,USD,0.15,0.0335,0.5,0.083,2026-
 observed,deepseek/deepseek-v4-pro,openrouter,STANDARD,USD,0.95526,0.648672,1.91052,1.297344,2026-11-07T02:15:07Z,
 observed,deepseek/deepseek-v4.1-flash,openrouter,STANDARD,USD,0.045,0.051,0.5,0.567,2026-11-07T02:15:07Z,
 observed,deepseek/deepseek-v4-pro,openrouter,STANDARD,USD,1.6,0.95526,3.2,1.91052,2026-11-06T02:15:07Z,
-observed,meta/llama-4-maverick,openrouter,STANDARD,USD,0.1875,0.35,0.6525,1,2026-11-05T02:15:08Z,
-observed,zhipu/glm-5.3,openrouter,STANDARD,USD,0.08,0.0699,3.6,1.4,2026-11-05T02:15:08Z,
-observed,zhipu/glm-5.3-flash,openrouter,STANDARD,USD,0.0269,0.15,0.0996,0.5,2026-11-05T02:15:08Z,
